@@ -1,0 +1,21 @@
+header {
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem;
+}
+
+#header-input {
+  border: 1px solid white;
+  width: 33%;
+  padding: 0.5em;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  header {
+    justify-content: center;
+  }
+  #header-input {
+    flex-grow: 1;
+  }
+}
